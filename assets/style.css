@@ -113,7 +113,7 @@ a:hover { text-decoration-thickness: 3px; }
   padding-block: clamp(2.5rem, 7vw, 6rem) var(--space);
 }
 .hero .lead { margin-block: 1.5rem 2rem; font-size: clamp(1.25rem, 2vw, 1.5rem); }
-.hero .letter { margin-top: 2rem; max-width: 44ch; color: var(--muted); }
+.hero .intro { margin-top: 2rem; max-width: 44ch; color: var(--muted); }
 .crossed h2 { margin-bottom: 0.75rem; font-size: 1rem; font-weight: 700; letter-spacing: 0; }
 .crossed ul { padding: 0; list-style: none; border-top: 2px solid var(--ink); }
 .crossed li {
