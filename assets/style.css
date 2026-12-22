@@ -158,27 +158,12 @@ a:hover { text-decoration-thickness: 3px; }
 
 /* My work */
 .project { display: grid; gap: 1.75rem; }
-.project + .project { margin-top: clamp(3.5rem, 8vw, 6rem); }
-.project h3 { margin-bottom: 1rem; font-size: clamp(1.625rem, 3vw, 2.25rem); }
+.project-text { margin-top: clamp(3.5rem, 8vw, 6rem); }
+.project h3, .project-text h3 { margin-bottom: 1rem; font-size: clamp(1.625rem, 3vw, 2.25rem); }
 .project ul { margin-top: 1rem; padding-left: 1.2em; }
 .project li { padding-block: 0.25rem; }
 .project li::marker { content: "✓  "; }
-.video { width: 100%; aspect-ratio: 16 / 9; }
-a.video {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: clamp(1.25rem, 3vw, 2rem);
-  background: var(--ink);
-  color: #fff;
-  text-decoration: none;
-}
-a.video strong { font-size: clamp(1.5rem, 4vw, 2.75rem); line-height: 1.1; letter-spacing: -0.02em; }
-a.video .button { padding: 0.7rem 1.1rem; }
-a.video[href]:hover .button { border-color: #fff; background: #fff; color: var(--ink); }
-iframe.video { display: block; border: 0; background: var(--ink); }
+video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--ink); }
 .video-note { margin-top: 0.75rem; color: var(--muted); font-size: 1rem; }
 
 /* About me */
@@ -186,7 +171,7 @@ iframe.video { display: block; border: 0; background: var(--ink); }
 .about { display: grid; gap: 2.5rem; }
 .section .about h2 { margin-bottom: 1.5rem; }
 .about p + p { margin-top: 1rem; }
-.about img { width: 100%; max-width: 28rem; aspect-ratio: 4 / 5; object-fit: cover; }
+.about img { width: 100%; max-width: 25rem; }
 
 /* Contact */
 .section .contact h2 { margin-bottom: 1.25rem; }

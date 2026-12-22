@@ -3,14 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Giuseppe Rotella | AI tools for recruiting teams</title>
   <meta name="description" content="I remove manual work from recruiting teams: interview notes, follow-ups and weekly reports. Fixed price. Ready in two weeks.">
   <meta name="theme-color" content="#f5f8fb">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/video.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -35,7 +34,7 @@
       <div>
         <h1>I remove manual work from recruiting teams.</h1>
         <p class="lead">Fixed price. Ready in two weeks.</p>
-        <a class="button" href="https://example.com/booking-link">Book a 15-minute call</a>
+        <a class="button" href="https://cal.com/giuseppe-rotella90/15min">Book a 15-minute call</a>
         <p class="letter">Did you receive a letter from me? Here you can see who I am and what I build.</p>
       </div>
       <div class="crossed">
@@ -108,38 +107,24 @@
             </ul>
           </div>
           <div class="project-video">
-            <!-- PLACEHOLDER: replace VIDEO-ID-INTERVIEW-COPILOT with the 11-character YouTube ID and delete the placeholder label -->
-            <a class="video" href="https://www.youtube.com/watch?v=VIDEO-ID-INTERVIEW-COPILOT" data-title="Video: Interview Copilot">
-              <strong>Interview Copilot in action</strong>
-              <span class="placeholder">[PLACEHOLDER: YouTube video]</span>
-              <span class="button">Load video from YouTube</span>
-            </a>
-            <p class="video-note">YouTube is loaded only when you click. Data such as your IP address is then sent to Google. <a href="privacy/#youtube">More about privacy</a></p>
+            <video controls preload="none" playsinline width="1920" height="1080" poster="assets/interview-copilot.jpg" aria-label="Demo of Interview Copilot">
+              <source src="assets/interview-copilot.mp4" type="video/mp4">
+              <a href="assets/interview-copilot.mp4">Watch the video</a>
+            </video>
+            <p class="video-note">Simulated interview. The candidate is not real.</p>
           </div>
         </article>
 
-        <article class="project">
-          <div>
-            <h3>Employee of the Week</h3>
-            <p>A Slack app for team recognition.</p>
-          </div>
-          <div class="project-video">
-            <!-- PLACEHOLDER: replace VIDEO-ID-EMPLOYEE-OF-THE-WEEK with the 11-character YouTube ID and delete the placeholder label -->
-            <a class="video" href="https://www.youtube.com/watch?v=VIDEO-ID-EMPLOYEE-OF-THE-WEEK" data-title="Video: Employee of the Week">
-              <strong>Employee of the Week in action</strong>
-              <span class="placeholder">[PLACEHOLDER: YouTube video]</span>
-              <span class="button">Load video from YouTube</span>
-            </a>
-            <p class="video-note">YouTube is loaded only when you click. Data such as your IP address is then sent to Google. <a href="privacy/#youtube">More about privacy</a></p>
-          </div>
+        <article class="project-text">
+          <h3>Employee of the Week</h3>
+          <p>A Slack app for team recognition.</p>
         </article>
       </div>
     </section>
 
     <section class="section divided" id="about">
       <div class="wrap about">
-        <!-- PLACEHOLDER: replace photo-placeholder.svg with photo.jpg -->
-        <img src="assets/photo-placeholder.svg" width="800" height="1000" alt="Placeholder for a photo of Giuseppe Rotella" loading="lazy">
+        <img src="assets/photo.jpg" width="400" height="400" alt="Giuseppe Rotella" loading="lazy">
         <div>
           <h2>About me</h2>
           <p>I am Giuseppe Rotella. I have worked in recruiting for ten years.</p>
@@ -153,9 +138,9 @@
       <div class="wrap contact">
         <h2>Which task would you like to get rid of?</h2>
         <p>Book a 15-minute call or send me an email.</p>
-        <a class="button" href="https://example.com/booking-link">Book a 15-minute call</a>
-        <p><span class="placeholder">[PLACEHOLDER: booking link]</span></p>
-        <p>Email: <a href="mailto:email@example.com">email@example.com</a> <span class="placeholder">[PLACEHOLDER: email address]</span></p>
+        <a class="button" href="https://cal.com/giuseppe-rotella90/15min">Book a 15-minute call</a>
+        <p>Email: <a href="mailto:Gi.Rotella@outlook.com">Gi.Rotella@outlook.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/giusepperotella/">linkedin.com/in/giusepperotella</a></p>
       </div>
     </section>
   </main>
